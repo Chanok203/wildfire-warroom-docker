@@ -1,0 +1,6 @@
+.env
+
+docker/**/data/*
+docker/**/log/*
+
+!**/.gitkeep
